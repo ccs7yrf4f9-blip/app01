@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="pet.css">
+</head>
+<body>
+  <div id="exBack"></div>
+  <div id="stage"></div>
+  <div id="exFront"></div>
+  <canvas id="fxcanvas"></canvas>
+  <div id="fx"></div>
+  <div id="bubble"></div>
+  <div id="touch"></div>
+  <div id="hint"></div>
+  <div id="quiz"></div>
+  <div id="exercise"></div>
+  <div id="arcade"></div>
+  <div id="partyBar"><div class="pt-top"><span class="pt-title"></span><button class="pt-x" data-i18n="stop">✕ 그만</button></div><div class="pt-leader"></div><div class="pt-songs"></div></div>
+  <div id="toolbar">
+    <button data-sub="follow" data-i18n="follow">👆 따라와</button>
+    <button data-sub="fetch">🎾 공놀이</button>
+    <button data-sub="tag" data-i18n="tag">🏃 술래잡기</button>
+    <button data-sub="solo" data-i18n="solo">🧸 혼자놀기</button>
+    <button data-toy="treat" data-i18n="treat">🦴 간식</button>
+    <button data-toy="bubbles" data-i18n="bubbles">🫧 비눗방울</button>
+    <button data-sub="quiz" data-i18n="quiz">📚 공부놀이</button>
+    <button data-sub="exercise" data-i18n="exercise">🏋️ 운동</button>
+    <button data-sub="arcade" data-i18n="arcade">🎮 게임</button>
+    <button data-party data-i18n="party">🎶 댄스파티</button>
+    <button id="openSetup" data-i18n="settings">⚙️ 꾸미기 · 설정</button>
+    <button data-lang data-i18n="language">🌐 언어</button>
+    <button id="soundBtn">🔊 울음소리</button>
+    <button id="quitApp" data-i18n="quit">⏻ 종료</button>
+    <button id="closePlay">✕</button>
+  </div>
+  <script type="module" src="pet.js"></script>
+</body>
+</html>

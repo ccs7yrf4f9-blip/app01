@@ -1,0 +1,770 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04D064603E054CABD356433E /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AE5B1FD1B8523E7CFD64CA /* L10n.swift */; };
+		0D2F681389DF63F66D42BCDC /* FocusLive.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF0D3D5244938FC852B96513 /* FocusLive.swift */; };
+		1F51ABBBF850E3E5D680E365 /* Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B34D8F6B1052CDDB205904D /* Shared.swift */; };
+		217DBE8F0F26BB8E2C83DFDE /* Growth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EDCB2D472DDBBDC31D0A81 /* Growth.swift */; };
+		2D17B1953C25ABAE7549DF5F /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = B4E79DA81D560A825AA84272 /* GoogleMobileAds */; };
+		39B5633D7A710553C3276C12 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AE5B1FD1B8523E7CFD64CA /* L10n.swift */; };
+		39E9465D0AC51E81885C5903 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 207804A594E7405E308B7ED1 /* PrivacyInfo.xcprivacy */; };
+		44412EDD514703A7D327712F /* Growth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EDCB2D472DDBBDC31D0A81 /* Growth.swift */; };
+		4FE0EE411E3EB363B2BEB63B /* WebKitSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7AF01ED7EB5C37F4308250 /* WebKitSupport.swift */; };
+		55B76B5FCAF942E3EACB071E /* SetupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254EAF4637CFF05D63FFB22C /* SetupViewController.swift */; };
+		5FFFDEF679500EA580DD9EF4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E50F590F36C66F8C83E89E92 /* Assets.xcassets */; };
+		62AF450E5C8BA9F06BD52902 /* Monitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD8116EFB4B8F02B4E94AF1 /* Monitor.swift */; };
+		7BA3BBBDEF4A576388894251 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AE5B1FD1B8523E7CFD64CA /* L10n.swift */; };
+		812D5CAF49F39FBE0679D2D0 /* Growth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EDCB2D472DDBBDC31D0A81 /* Growth.swift */; };
+		8D95F637AEC73471A172A755 /* FocusActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3BDEE42F9BA28A80BA5586 /* FocusActivity.swift */; };
+		98FE48F12F696AE24E664A8B /* Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B34D8F6B1052CDDB205904D /* Shared.swift */; };
+		9DB2A8892F6B9FCD8EB8F5F1 /* Growth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EDCB2D472DDBBDC31D0A81 /* Growth.swift */; };
+		A8032A57EE9412D5A6C55E7F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AFA0439E7655EB8C83936A2D /* PrivacyInfo.xcprivacy */; };
+		B1DF77FDD8215B582E294500 /* GrowthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA694A7D8CB769D8C019C3DE /* GrowthView.swift */; };
+		B303F0CB6750FDA31AF262E6 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57AE5B1FD1B8523E7CFD64CA /* L10n.swift */; };
+		B3DD78916347055E11E97FD9 /* web in Resources */ = {isa = PBXBuildFile; fileRef = 469E859F4EC5F43B5E73008C /* web */; };
+		B4283E166531FE64E14F2E6A /* PetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8995BB246475A1225A30D2CB /* PetViewController.swift */; };
+		B667C45EE5E9DF91DB87FC85 /* PetWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2E5EFC74B7BF902B0AEE8E0D /* PetWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C2D6327CEDEF18AE5BDC970F /* ScreenTimeShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C328581F8C282C4C257A9E2 /* ScreenTimeShared.swift */; };
+		D59AD400CB0E2688FFAB30A0 /* FocusActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3BDEE42F9BA28A80BA5586 /* FocusActivity.swift */; };
+		D5FEFCEA9B62CC0DF3EB9911 /* ScreenTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41006963C97AC0CB541F70F9 /* ScreenTime.swift */; };
+		D7E63CF1359C445A8CEEF957 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B808746546CB82B5CF26047B /* AppDelegate.swift */; };
+		D8AD7A83FAD18AD067E37263 /* ScreenTimeMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4E25D5BC0AB83DCCE42ECCE3 /* ScreenTimeMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DAEDF318217ABA51E68559AA /* ScreenTimeShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C328581F8C282C4C257A9E2 /* ScreenTimeShared.swift */; };
+		E2451B5E17E39ABDE2B3DA19 /* ShieldConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C42BACFD6FFF069430A38E /* ShieldConfig.swift */; };
+		E6163885CB3FE68BDD91C30D /* PetAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 150ED9616E48F06BFEB8716B /* PetAlarm.swift */; };
+		E8925D629F0FC07B0F2A3E85 /* Ads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E390B36A2B3CDCA6CAE18D /* Ads.swift */; };
+		EDAEC2D2C232DD22C7BBE265 /* Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B34D8F6B1052CDDB205904D /* Shared.swift */; };
+		F323F0BE58897D13A6BBB463 /* PetWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EF167718AA870F86C83D92 /* PetWidget.swift */; };
+		F38846F0F153C7E7BD84244D /* ShieldConfig.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 874CE1CB4C2DF9BCBE418060 /* ShieldConfig.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F3C0B161F9A0D5CCAF694C61 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D3FBC467F303CD99CF0CC187 /* PrivacyInfo.xcprivacy */; };
+		F5C55640E56F847E9AAA867C /* Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B34D8F6B1052CDDB205904D /* Shared.swift */; };
+		F6B4093A691D7C897E9EB21A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CA514D13BC309F911F99A1E6 /* PrivacyInfo.xcprivacy */; };
+		F86D7D02BC0434105033C47F /* FocusLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87A6DD484C714FAF1D486FB8 /* FocusLiveActivity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		50998217AE4D0DE8826C9B3F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 91B7D44A7DDB26D5B4B0DD10;
+			remoteInfo = ShieldConfig;
+		};
+		C36D2689724B8FF551CEAF8F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E2C013D1AAD421A770C0E02E;
+			remoteInfo = PetWidget;
+		};
+		D2654CA5FF0C9FF50319A718 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 072610C343FB3D46D5C83539;
+			remoteInfo = ScreenTimeMonitor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		425893CE4AEDF359C5F0F0D7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B667C45EE5E9DF91DB87FC85 /* PetWidget.appex in Embed Foundation Extensions */,
+				D8AD7A83FAD18AD067E37263 /* ScreenTimeMonitor.appex in Embed Foundation Extensions */,
+				F38846F0F153C7E7BD84244D /* ShieldConfig.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06EF167718AA870F86C83D92 /* PetWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetWidget.swift; sourceTree = "<group>"; };
+		0F7AF01ED7EB5C37F4308250 /* WebKitSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebKitSupport.swift; sourceTree = "<group>"; };
+		150ED9616E48F06BFEB8716B /* PetAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetAlarm.swift; sourceTree = "<group>"; };
+		1DE3CAC3E5F29EBD8B3DE5EE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		207804A594E7405E308B7ED1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		254EAF4637CFF05D63FFB22C /* SetupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupViewController.swift; sourceTree = "<group>"; };
+		29C6C2697E7EAE9D24D3B519 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2C328581F8C282C4C257A9E2 /* ScreenTimeShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeShared.swift; sourceTree = "<group>"; };
+		2E5EFC74B7BF902B0AEE8E0D /* PetWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PetWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		31E390B36A2B3CDCA6CAE18D /* Ads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ads.swift; sourceTree = "<group>"; };
+		41006963C97AC0CB541F70F9 /* ScreenTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTime.swift; sourceTree = "<group>"; };
+		469E859F4EC5F43B5E73008C /* web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = web; sourceTree = SOURCE_ROOT; };
+		4E25D5BC0AB83DCCE42ECCE3 /* ScreenTimeMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenTimeMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		57AE5B1FD1B8523E7CFD64CA /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		585F74FB6D91050397078AD7 /* PetWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PetWidget.entitlements; sourceTree = "<group>"; };
+		64EDCB2D472DDBBDC31D0A81 /* Growth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Growth.swift; sourceTree = "<group>"; };
+		75C42BACFD6FFF069430A38E /* ShieldConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfig.swift; sourceTree = "<group>"; };
+		874CE1CB4C2DF9BCBE418060 /* ShieldConfig.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShieldConfig.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		87A6DD484C714FAF1D486FB8 /* FocusLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusLiveActivity.swift; sourceTree = "<group>"; };
+		8995BB246475A1225A30D2CB /* PetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetViewController.swift; sourceTree = "<group>"; };
+		9874EDAC4831A10092E3C083 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9B09BCCC54D3AA7293DA6A67 /* MungNyang.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MungNyang.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9B34D8F6B1052CDDB205904D /* Shared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared.swift; sourceTree = "<group>"; };
+		AFA0439E7655EB8C83936A2D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B808746546CB82B5CF26047B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C26527288942D909479FA57D /* ShieldConfig.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShieldConfig.entitlements; sourceTree = "<group>"; };
+		CA514D13BC309F911F99A1E6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CF0D3D5244938FC852B96513 /* FocusLive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusLive.swift; sourceTree = "<group>"; };
+		D3FBC467F303CD99CF0CC187 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DA3BDEE42F9BA28A80BA5586 /* FocusActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusActivity.swift; sourceTree = "<group>"; };
+		DBD8116EFB4B8F02B4E94AF1 /* Monitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Monitor.swift; sourceTree = "<group>"; };
+		E50F590F36C66F8C83E89E92 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E7080BA7C9CF6848AA20EA54 /* MungNyang.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MungNyang.entitlements; sourceTree = "<group>"; };
+		E932452B70EB73F188EA4001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		EA694A7D8CB769D8C019C3DE /* GrowthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthView.swift; sourceTree = "<group>"; };
+		FBF60E2DB6AC0F08E4DE0B25 /* ScreenTimeMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTimeMonitor.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD5B0EED8785ED9C71922A7F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D17B1953C25ABAE7549DF5F /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		195D17FEDB6939E9720AF544 /* PetWidget */ = {
+			isa = PBXGroup;
+			children = (
+				87A6DD484C714FAF1D486FB8 /* FocusLiveActivity.swift */,
+				9874EDAC4831A10092E3C083 /* Info.plist */,
+				585F74FB6D91050397078AD7 /* PetWidget.entitlements */,
+				06EF167718AA870F86C83D92 /* PetWidget.swift */,
+				207804A594E7405E308B7ED1 /* PrivacyInfo.xcprivacy */,
+			);
+			path = PetWidget;
+			sourceTree = "<group>";
+		};
+		7942D9C22D9467853D01CEB9 /* ScreenTimeMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				29C6C2697E7EAE9D24D3B519 /* Info.plist */,
+				DBD8116EFB4B8F02B4E94AF1 /* Monitor.swift */,
+				AFA0439E7655EB8C83936A2D /* PrivacyInfo.xcprivacy */,
+				FBF60E2DB6AC0F08E4DE0B25 /* ScreenTimeMonitor.entitlements */,
+			);
+			path = ScreenTimeMonitor;
+			sourceTree = "<group>";
+		};
+		8241ED42B56CC1DA7F726566 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9B09BCCC54D3AA7293DA6A67 /* MungNyang.app */,
+				2E5EFC74B7BF902B0AEE8E0D /* PetWidget.appex */,
+				4E25D5BC0AB83DCCE42ECCE3 /* ScreenTimeMonitor.appex */,
+				874CE1CB4C2DF9BCBE418060 /* ShieldConfig.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A2772EB5676ED2B691193947 = {
+			isa = PBXGroup;
+			children = (
+				469E859F4EC5F43B5E73008C /* web */,
+				C0DDDEC2FD6F0D9E76DFDA52 /* MungNyang */,
+				195D17FEDB6939E9720AF544 /* PetWidget */,
+				7942D9C22D9467853D01CEB9 /* ScreenTimeMonitor */,
+				DDD5BC7CCEF187D93288F630 /* ShieldConfig */,
+				C64F91A36BC1DFFBFBF7BCE4 /* Shared */,
+				8241ED42B56CC1DA7F726566 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C0DDDEC2FD6F0D9E76DFDA52 /* MungNyang */ = {
+			isa = PBXGroup;
+			children = (
+				31E390B36A2B3CDCA6CAE18D /* Ads.swift */,
+				B808746546CB82B5CF26047B /* AppDelegate.swift */,
+				E50F590F36C66F8C83E89E92 /* Assets.xcassets */,
+				CF0D3D5244938FC852B96513 /* FocusLive.swift */,
+				EA694A7D8CB769D8C019C3DE /* GrowthView.swift */,
+				E932452B70EB73F188EA4001 /* Info.plist */,
+				E7080BA7C9CF6848AA20EA54 /* MungNyang.entitlements */,
+				150ED9616E48F06BFEB8716B /* PetAlarm.swift */,
+				8995BB246475A1225A30D2CB /* PetViewController.swift */,
+				CA514D13BC309F911F99A1E6 /* PrivacyInfo.xcprivacy */,
+				41006963C97AC0CB541F70F9 /* ScreenTime.swift */,
+				254EAF4637CFF05D63FFB22C /* SetupViewController.swift */,
+				0F7AF01ED7EB5C37F4308250 /* WebKitSupport.swift */,
+			);
+			path = MungNyang;
+			sourceTree = "<group>";
+		};
+		C64F91A36BC1DFFBFBF7BCE4 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DA3BDEE42F9BA28A80BA5586 /* FocusActivity.swift */,
+				64EDCB2D472DDBBDC31D0A81 /* Growth.swift */,
+				57AE5B1FD1B8523E7CFD64CA /* L10n.swift */,
+				2C328581F8C282C4C257A9E2 /* ScreenTimeShared.swift */,
+				9B34D8F6B1052CDDB205904D /* Shared.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		DDD5BC7CCEF187D93288F630 /* ShieldConfig */ = {
+			isa = PBXGroup;
+			children = (
+				1DE3CAC3E5F29EBD8B3DE5EE /* Info.plist */,
+				D3FBC467F303CD99CF0CC187 /* PrivacyInfo.xcprivacy */,
+				C26527288942D909479FA57D /* ShieldConfig.entitlements */,
+				75C42BACFD6FFF069430A38E /* ShieldConfig.swift */,
+			);
+			path = ShieldConfig;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		072610C343FB3D46D5C83539 /* ScreenTimeMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F01EF78991B049AFC841DE44 /* Build configuration list for PBXNativeTarget "ScreenTimeMonitor" */;
+			buildPhases = (
+				A2ADA2B1D432AAB921AD0D37 /* Sources */,
+				84DC319B36EE1F1F398A1EF0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScreenTimeMonitor;
+			packageProductDependencies = (
+			);
+			productName = ScreenTimeMonitor;
+			productReference = 4E25D5BC0AB83DCCE42ECCE3 /* ScreenTimeMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		60A4B74C6694FA03267E60C2 /* MungNyang */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0302DB2A3F74AE96C318C7E /* Build configuration list for PBXNativeTarget "MungNyang" */;
+			buildPhases = (
+				A7E87F25E113DE01C073605A /* Sources */,
+				60124E631C9EF4E86FDBA6D1 /* Resources */,
+				DD5B0EED8785ED9C71922A7F /* Frameworks */,
+				425893CE4AEDF359C5F0F0D7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				655866278F7202D3F90B6A2E /* PBXTargetDependency */,
+				9CD4BA4D6CFE00BF901411AE /* PBXTargetDependency */,
+				2FA512233D211FF755311896 /* PBXTargetDependency */,
+			);
+			name = MungNyang;
+			packageProductDependencies = (
+				B4E79DA81D560A825AA84272 /* GoogleMobileAds */,
+			);
+			productName = MungNyang;
+			productReference = 9B09BCCC54D3AA7293DA6A67 /* MungNyang.app */;
+			productType = "com.apple.product-type.application";
+		};
+		91B7D44A7DDB26D5B4B0DD10 /* ShieldConfig */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A6F9EC6969E51B91C5CF00C /* Build configuration list for PBXNativeTarget "ShieldConfig" */;
+			buildPhases = (
+				DFC4FCAEC7ADE27C7108D9DB /* Sources */,
+				00286F4D2826AE44A4123B87 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShieldConfig;
+			packageProductDependencies = (
+			);
+			productName = ShieldConfig;
+			productReference = 874CE1CB4C2DF9BCBE418060 /* ShieldConfig.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E2C013D1AAD421A770C0E02E /* PetWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 591DC9603C3132E5A9EE18D2 /* Build configuration list for PBXNativeTarget "PetWidget" */;
+			buildPhases = (
+				351AEA6A5949F6C8A3B32994 /* Sources */,
+				6D0CF0A602E1AFDF7154DA93 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PetWidget;
+			packageProductDependencies = (
+			);
+			productName = PetWidget;
+			productReference = 2E5EFC74B7BF902B0AEE8E0D /* PetWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					60A4B74C6694FA03267E60C2 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					E2C013D1AAD421A770C0E02E = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					072610C343FB3D46D5C83539 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					91B7D44A7DDB26D5B4B0DD10 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AC4D63F12EBBDCB32DFBA89F /* Build configuration list for PBXProject "MungNyang" */;
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ko,
+				en,
+			);
+			mainGroup = A2772EB5676ED2B691193947;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A46A1BCE0B67C45BEC8F435B /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8241ED42B56CC1DA7F726566 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				60A4B74C6694FA03267E60C2 /* MungNyang */,
+				E2C013D1AAD421A770C0E02E /* PetWidget */,
+				072610C343FB3D46D5C83539 /* ScreenTimeMonitor */,
+				91B7D44A7DDB26D5B4B0DD10 /* ShieldConfig */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00286F4D2826AE44A4123B87 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3C0B161F9A0D5CCAF694C61 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60124E631C9EF4E86FDBA6D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5FFFDEF679500EA580DD9EF4 /* Assets.xcassets in Resources */,
+				F6B4093A691D7C897E9EB21A /* PrivacyInfo.xcprivacy in Resources */,
+				B3DD78916347055E11E97FD9 /* web in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D0CF0A602E1AFDF7154DA93 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39E9465D0AC51E81885C5903 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84DC319B36EE1F1F398A1EF0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8032A57EE9412D5A6C55E7F /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		351AEA6A5949F6C8A3B32994 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F323F0BE58897D13A6BBB463 /* PetWidget.swift in Sources */,
+				F86D7D02BC0434105033C47F /* FocusLiveActivity.swift in Sources */,
+				7BA3BBBDEF4A576388894251 /* L10n.swift in Sources */,
+				1F51ABBBF850E3E5D680E365 /* Shared.swift in Sources */,
+				812D5CAF49F39FBE0679D2D0 /* Growth.swift in Sources */,
+				8D95F637AEC73471A172A755 /* FocusActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2ADA2B1D432AAB921AD0D37 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				62AF450E5C8BA9F06BD52902 /* Monitor.swift in Sources */,
+				B303F0CB6750FDA31AF262E6 /* L10n.swift in Sources */,
+				98FE48F12F696AE24E664A8B /* Shared.swift in Sources */,
+				44412EDD514703A7D327712F /* Growth.swift in Sources */,
+				DAEDF318217ABA51E68559AA /* ScreenTimeShared.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7E87F25E113DE01C073605A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8925D629F0FC07B0F2A3E85 /* Ads.swift in Sources */,
+				D7E63CF1359C445A8CEEF957 /* AppDelegate.swift in Sources */,
+				B4283E166531FE64E14F2E6A /* PetViewController.swift in Sources */,
+				55B76B5FCAF942E3EACB071E /* SetupViewController.swift in Sources */,
+				4FE0EE411E3EB363B2BEB63B /* WebKitSupport.swift in Sources */,
+				D5FEFCEA9B62CC0DF3EB9911 /* ScreenTime.swift in Sources */,
+				0D2F681389DF63F66D42BCDC /* FocusLive.swift in Sources */,
+				E6163885CB3FE68BDD91C30D /* PetAlarm.swift in Sources */,
+				B1DF77FDD8215B582E294500 /* GrowthView.swift in Sources */,
+				39B5633D7A710553C3276C12 /* L10n.swift in Sources */,
+				EDAEC2D2C232DD22C7BBE265 /* Shared.swift in Sources */,
+				217DBE8F0F26BB8E2C83DFDE /* Growth.swift in Sources */,
+				C2D6327CEDEF18AE5BDC970F /* ScreenTimeShared.swift in Sources */,
+				D59AD400CB0E2688FFAB30A0 /* FocusActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFC4FCAEC7ADE27C7108D9DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2451B5E17E39ABDE2B3DA19 /* ShieldConfig.swift in Sources */,
+				04D064603E054CABD356433E /* L10n.swift in Sources */,
+				F5C55640E56F847E9AAA867C /* Shared.swift in Sources */,
+				9DB2A8892F6B9FCD8EB8F5F1 /* Growth.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2FA512233D211FF755311896 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 91B7D44A7DDB26D5B4B0DD10 /* ShieldConfig */;
+			targetProxy = 50998217AE4D0DE8826C9B3F /* PBXContainerItemProxy */;
+		};
+		655866278F7202D3F90B6A2E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E2C013D1AAD421A770C0E02E /* PetWidget */;
+			targetProxy = C36D2689724B8FF551CEAF8F /* PBXContainerItemProxy */;
+		};
+		9CD4BA4D6CFE00BF901411AE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 072610C343FB3D46D5C83539 /* ScreenTimeMonitor */;
+			targetProxy = D2654CA5FF0C9FF50319A718 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03E09CFA6F3B6CA7574DF724 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		0970CB3538D8AFF1451E38CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ScreenTimeMonitor/ScreenTimeMonitor.entitlements;
+				INFOPLIST_FILE = ScreenTimeMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.monitor;
+				PRODUCT_NAME = ScreenTimeMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		18D9C93DBA113551655727AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShieldConfig/ShieldConfig.entitlements;
+				INFOPLIST_FILE = ShieldConfig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.shield;
+				PRODUCT_NAME = ShieldConfig;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3F2DF7D8849F331365224290 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ADMOB_APP_ID = "ca-app-pub-3940256099942544~1458002511";
+				ADMOB_BANNER_ID = "ca-app-pub-3940256099942544/2435281174";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MungNyang/MungNyang.entitlements;
+				INFOPLIST_FILE = MungNyang/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-weak_framework",
+					"AlarmKit",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang;
+				PRODUCT_NAME = MungNyang;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4D084DC6985D24648EE59E90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ShieldConfig/ShieldConfig.entitlements;
+				INFOPLIST_FILE = ShieldConfig/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.shield;
+				PRODUCT_NAME = ShieldConfig;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		64709C05FD3E8D2FCB9AC2AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		66B183B2BD91DA28DE5835BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PetWidget/PetWidget.entitlements;
+				INFOPLIST_FILE = PetWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.widget;
+				PRODUCT_NAME = PetWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7DB70A7C88BB73DF65B693CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = ScreenTimeMonitor/ScreenTimeMonitor.entitlements;
+				INFOPLIST_FILE = ScreenTimeMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.monitor;
+				PRODUCT_NAME = ScreenTimeMonitor;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		881480221031B1BB0E8E2EB9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ADMOB_APP_ID = "ca-app-pub-3940256099942544~1458002511";
+				ADMOB_BANNER_ID = "ca-app-pub-3940256099942544/2435281174";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MungNyang/MungNyang.entitlements;
+				INFOPLIST_FILE = MungNyang/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-weak_framework",
+					"AlarmKit",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang;
+				PRODUCT_NAME = MungNyang;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C1E78C12FD8D2CC2F704A796 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PetWidget/PetWidget.entitlements;
+				INFOPLIST_FILE = PetWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaegeon.mungnyang.widget;
+				PRODUCT_NAME = PetWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A6F9EC6969E51B91C5CF00C /* Build configuration list for PBXNativeTarget "ShieldConfig" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18D9C93DBA113551655727AF /* Debug */,
+				4D084DC6985D24648EE59E90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		591DC9603C3132E5A9EE18D2 /* Build configuration list for PBXNativeTarget "PetWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66B183B2BD91DA28DE5835BD /* Debug */,
+				C1E78C12FD8D2CC2F704A796 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC4D63F12EBBDCB32DFBA89F /* Build configuration list for PBXProject "MungNyang" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				64709C05FD3E8D2FCB9AC2AD /* Debug */,
+				03E09CFA6F3B6CA7574DF724 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0302DB2A3F74AE96C318C7E /* Build configuration list for PBXNativeTarget "MungNyang" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				881480221031B1BB0E8E2EB9 /* Debug */,
+				3F2DF7D8849F331365224290 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F01EF78991B049AFC841DE44 /* Build configuration list for PBXNativeTarget "ScreenTimeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DB70A7C88BB73DF65B693CF /* Debug */,
+				0970CB3538D8AFF1451E38CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A46A1BCE0B67C45BEC8F435B /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B4E79DA81D560A825AA84272 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A46A1BCE0B67C45BEC8F435B /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

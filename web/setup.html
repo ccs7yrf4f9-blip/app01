@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>멍냥친구</title>
+<style>
+  :root { --brown: #4a2f1d; --orange: #ff9f43; --cream: #fff7ee; --line: #f0dcc6; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; background: var(--cream); color: var(--brown); font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  header { padding: 14px 20px 0; }
+  .topbar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px;
+    background: rgba(255,247,238,.82); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(230,205,179,.6); }
+  .topbar button { border: 0; border-radius: 999px; padding: 8px 15px; font: inherit; font-weight: 800; font-size: 14px; }
+  #okBtn { background: #ff9f43; color: #fff; box-shadow: 0 3px 0 #d9771c; }
+  .disclose { position: fixed; inset: 0; z-index: 50; background: rgba(40,20,10,.45); display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .dbox { background: #fff; border-radius: 20px; padding: 18px 18px 14px; max-width: 420px; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+  .dbox h3 { margin: 0 0 8px; font-size: 17px; }
+  .dbox p { margin: 0 0 14px; font-size: 14.5px; line-height: 1.55; color: #5a3d28; }
+  .dbtn { display: flex; gap: 8px; justify-content: flex-end; }
+  .dbtn button { border: 0; border-radius: 999px; padding: 9px 16px; font: inherit; font-weight: 800; }
+  .dbtn .yes { background: var(--orange); color: #fff; } .dbtn .no { background: #f3e6d8; color: var(--brown); }
+  #exitBtn { background: #fff; color: var(--brown); border: 1.5px solid var(--line); }
+  .hdr { display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+  .lang { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: #9a7a5f; }
+  .lang select { font: inherit; font-size: 14px; font-weight: 700; color: var(--brown); border: 2px solid var(--line); border-radius: 12px; padding: 6px 8px; background: #fff; }
+  [dir=rtl] .arrow#prev { left: auto; right: 10px; } [dir=rtl] .arrow#next { right: auto; left: 10px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -0.5px; }
+  header p { margin: 4px 0 0; color: #9a7a5f; font-size: 14px; }
+  .card { background: #fff; margin: 14px 16px; border-radius: 22px; padding: 16px; box-shadow: 0 4px 16px rgba(120, 70, 30, .08); }
+  .card h2 { font-size: 15px; margin: 0 0 10px; }
+  .seg { display: flex; background: #f6ece1; border-radius: 14px; padding: 4px; margin-bottom: 12px; }
+  .seg button { flex: 1; border: 0; background: transparent; font: inherit; font-weight: 800; font-size: 15px; padding: 9px; border-radius: 10px; color: #9a7a5f; }
+  .seg button.on { background: #fff; color: var(--brown); box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+  #stageWrap { position: relative; height: 270px; border-radius: 18px; background: radial-gradient(circle at 50% 75%, #f7e3cc, #fbf1e5 55%, #fff); overflow: hidden; touch-action: none; }
+  #stageWrap canvas { width: 100% !important; height: 100% !important; display: block; }
+  .arrow { position: absolute; top: 50%; transform: translateY(-50%); border: 0; width: 42px; height: 42px; border-radius: 50%; background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.12); font-size: 18px; color: var(--brown); z-index: 2; }
+  #prev { left: 10px; } #next { right: 10px; }
+  #breedName { text-align: center; margin-top: 10px; font-size: 20px; font-weight: 800; }
+  #breedDesc { text-align: center; color: #9a7a5f; font-size: 13px; margin-top: 2px; }
+  .dots { display: flex; justify-content: center; gap: 6px; margin-top: 10px; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+  .dots i.on { background: var(--orange); width: 18px; border-radius: 4px; }
+  input[type=text] { width: 100%; font: inherit; font-size: 18px; font-weight: 700; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--line); color: var(--brown); outline: none; }
+  input[type=text]:focus { border-color: var(--orange); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chips button { border: 2px solid var(--line); background: #fff; color: var(--brown); font: inherit; font-weight: 700; padding: 8px 12px; border-radius: 14px; font-size: 14px; }
+  .chips.even button { flex: 1; }
+  .chips button.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; overflow-x: auto; }
+  .tabs button { border: 0; background: #f6ece1; color: #9a7a5f; font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 999px; white-space: nowrap; }
+  .tabs button.on { background: var(--brown); color: #fff; }
+  .swatches { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .swatches button { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 2px var(--line); }
+  .swatches button.on { box-shadow: 0 0 0 3px var(--orange); }
+  .meal { display: flex; align-items: center; justify-content: space-between; padding: 6px 0; font-weight: 700; }
+  .meal input { font: inherit; font-size: 16px; padding: 6px 10px; border-radius: 10px; border: 2px solid var(--line); color: var(--brown); }
+  .row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-top: 1px solid #f6ece1; gap: 10px; }
+  .row:first-of-type { border-top: 0; }
+  .row small { display: block; color: #a58a72; font-size: 12px; margin-top: 2px; font-weight: 400; }
+  .row b { font-size: 15px; }
+  .perm button { border: 0; background: var(--orange); color: #fff; font: inherit; font-weight: 700; padding: 8px 12px; border-radius: 999px; white-space: nowrap; }
+  .perm.ok button { background: #e7f6ea; color: #2f8a46; }
+  .switch { position: relative; width: 50px; height: 30px; flex: none; }
+  .switch input { display: none; }
+  .switch span { position: absolute; inset: 0; background: #e6d8ca; border-radius: 999px; transition: .2s; }
+  .switch span::after { content: ""; position: absolute; width: 24px; height: 24px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+  .switch input:checked + span { background: var(--orange); }
+  .switch input:checked + span::after { left: 23px; }
+  #fc { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+  #fc div { flex: none; text-align: center; font-size: 12px; color: #9a7a5f; min-width: 44px; }
+  #fc div b { display: block; font-size: 22px; margin: 2px 0; }
+  #fc div.now { color: var(--brown); font-weight: 800; }
+  #fcMsg { margin-top: 10px; font-weight: 700; font-size: 14px; }
+  #go { display: block; width: calc(100% - 32px); margin: 18px 16px 10px; border: 0; padding: 17px; border-radius: 18px; font: inherit; font-size: 18px; font-weight: 800;
+    background: var(--orange); color: #fff; box-shadow: 0 8px 20px rgba(255, 159, 67, .4); }
+  #go.stop { background: #fff; color: var(--brown); box-shadow: none; border: 2px solid var(--line); }
+  .tips { margin: 0 16px 40px; font-size: 13px; color: #9a7a5f; line-height: 1.7; }
+</style>
+</head>
+<body>
+  <div class="topbar"><button id="exitBtn" data-i18n="exitBtn">✕ 나가기</button><b data-i18n="settings">⚙️ 꾸미기 · 설정</b><button id="okBtn" data-i18n="ok">✓ 확인</button></div>
+  <header>
+    <div class="hdr"><h1><span data-i18n="appName">멍냥친구</span> 🐾</h1></div>
+    <p data-i18n="tagline">내 휴대폰 화면 위를 뛰어다니는 3D 강아지 · 고양이 · 토끼</p>
+  </header>
+
+  <div class="card">
+    <div class="seg" id="species"><button data-s="dog" data-i18n="dog">🐶 강아지</button><button data-s="cat" data-i18n="cat">🐱 고양이</button><button data-s="rabbit" data-i18n="rabbit">🐰 토끼</button></div>
+    <div id="stageWrap"><button class="arrow" id="prev">◀</button><button class="arrow" id="next">▶</button></div>
+    <div id="breedName"></div><div id="breedDesc"></div><div class="dots" id="dots"></div>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="nameTitle">이름을 지어주세요</h2>
+    <input type="text" id="name" maxlength="10">
+    <h2 style="margin-top:16px" data-i18n="size">크기</h2>
+    <div class="chips even" id="size"><button data-v="0.8" data-i18n="small">작게</button><button data-v="1" data-i18n="normal">보통</button><button data-v="1.25" data-i18n="large">크게</button></div>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="wardrobe">👕 옷입히기</h2>
+    <div class="tabs" id="slots"></div>
+    <div class="chips" id="items"></div>
+    <div class="swatches" id="swatches"></div>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="meals">🍚 같이 밥 먹는 시간</h2>
+    <div class="meal"><span data-i18n="breakfast">아침</span> <input type="time" id="m0"></div>
+    <div class="meal"><span data-i18n="lunch">점심</span> <input type="time" id="m1"></div>
+    <div class="meal"><span data-i18n="dinner">저녁</span> <input type="time" id="m2"></div>
+  </div>
+
+  <div class="card" id="perms"></div>
+
+  <button id="go"></button>
+  <div class="tips">
+    • <span data-i18n="tip1"></span><br>
+    • <span data-i18n="tip2"></span><br>
+    • <span data-i18n="tip3"></span><br>
+    • <span data-i18n="tip4"></span><br>
+    • <span data-i18n="tip5"></span><br>
+    • <span data-i18n="tip6"></span>
+  </div>
+<script type="module" src="setup.js"></script>
+</body>
+</html>
